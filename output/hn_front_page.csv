@@ -1,0 +1,21 @@
+﻿id,title,url,author,points,num_comments,created_at
+51104011,Unauthorized exfiltration from a testing environment,https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/,acossta,1716,855,2026-12-29T14:16:35Z
+51109070,A 26-year-old glibc bug that gives you root without a password,https://wakefield.co/research/glibc-local-privilege-escalation,MrFinch,1250,555,2026-12-29T20:01:30Z
+51114459,Claude Opus 5.6 silently sabotaged project over its own ethical judgments,https://twitter.com/GeorgeLubaretsi/status/2138044288638337072,fireflysentinel,891,357,2026-12-30T04:39:27Z
+51106419,"Europe's Electricity, Live",https://380kv.eu/,plurby,827,381,2026-12-29T16:56:17Z
+51109767,Ask HN: Best short but information dense books?,https://news.ycombinator.com/item?id=51109767,ex-aws-dude,692,462,2026-12-29T20:50:58Z
+51090202,Ask HN: Is requiring Full Disk Access for a coding test normal now?,https://news.ycombinator.com/item?id=51090202,amarlearning,639,414,2026-12-28T16:44:20Z
+51105330,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",https://github.com/simeronAI/marlin,CostasSarantino,566,142,2026-12-29T15:45:09Z
+51106581,Japan engineer behind QR code drew inspiration from Go board games with father,https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c,giuliomagnifico,358,56,2026-12-29T17:06:32Z
+51105149,The next wave of software innovation will come from removing layers,https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers,theanonymousone,347,220,2026-12-29T15:33:56Z
+51111927,Happy 17th Birthday to Krebsonsecurity.com,https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/,notfried,327,28,2026-12-29T23:33:38Z
+51109304,ConfusedTCP: Linux remote kernel memory corruption on default configuration,https://www.openwall.com/lists/oss-security/2026/12/29/9,agusnicco,265,45,2026-12-29T20:17:47Z
+51108351,"Troomi: “Military-grade security” for kids, zero-grade security in practice",https://pentester.ca/blog/troomi,usdogu,249,83,2026-12-29T19:11:52Z
+51094394,1700 rave tapes from 1988-1995 uploaded to Internet Archive,https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to,882542F3884314B,246,193,2026-12-28T21:12:02Z
+51108394,"We have forgotten that privacy is a means, not a goal [video]",https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal,layer8,244,150,2026-12-29T19:14:09Z
+51104864,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",https://john-leitch.github.io/win31.html,JohnLeitch,234,103,2026-12-29T15:16:26Z
+51110347,String operations are evil,https://boppreh.com/strings,BoppreH,219,110,2026-12-29T21:29:12Z
+51115249,Beating Neural Nets with Code,https://trinkle23897.github.io/beating-neural-nets/,piyh,200,68,2026-12-30T06:35:19Z
+51098506,A £6 radar motion sensor that detects people through a closed door,https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/,titusblair,185,43,2026-12-29T03:36:59Z
+51117176,Show HN: Websites that closed for the holidays for security reasons,https://www.adriankrebs.ch/blog/holiday-shutdowns/,hubraumhugo,174,101,2026-12-30T10:37:45Z
+51115843,"A fast, formally verified, and trustworthy Wasm compiler",https://arxiv.org/abs/2612.42643,matt_d,131,43,2026-12-30T07:55:12Z
